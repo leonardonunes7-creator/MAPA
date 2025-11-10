@@ -1,0 +1,60 @@
+/* Define o body para usar flexbox e centralizar o conteúdo */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Ocupa a altura inteira da tela */
+    margin: 0;
+    color: #333;
+}
+
+/* Estiliza o contêiner principal */
+.container {
+    text-align: center;
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    font-size: 1.8em;
+    margin-bottom: 20px;
+}
+
+/* Estiliza o botão */
+#btnLocalizar {
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 1em;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#btnLocalizar:hover {
+    background-color: #0056b3;
+}
+
+/* Estiliza o parágrafo de resultado */
+#resultado {
+    margin-top: 25px;
+    font-size: 1.1em;
+    font-weight: bold;
+    min-height: 20px; /* Garante espaço mesmo se vazio */
+}
+/* ... (copie todo o CSS da 'style.css' anterior aqui) ... */
+
+/* ADIÇÃO PARA O MAPA */
+#map {
+    height: 450px; /* Altura definida é obrigatória */
+    width: 100%;   /* Ocupa a largura do container */
+    margin-top: 20px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    display: none; /* Começa escondido */
+}
